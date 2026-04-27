@@ -27,6 +27,14 @@
 \usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{listings}
+% ---- Citation style ----
+% natbib enables \citep{key} (parenthetical, "(Author, year)") and
+% \citet{key} (textual, "Author (year)") — the style used in
+% INFORMS and ML journals. Plain \cite{key} continues to work and
+% renders numerically (IEEE-style) when paired with the default
+% \setbibstyle{ieeetr} from the EPFL theme. Switch to author-year
+% with \setbibstyle{plainnat} or \setbibstyle{abbrvnat}.
+\usepackage[numbers,square,sort&compress]{natbib}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, positioning, calc}
 
@@ -151,7 +159,8 @@
   \end{equation*}
 
   \begin{itemize}
-    \item One-step MAML reformulation~\cite{finn2017maml,fallah2020convergence}:
+    \item One-step MAML reformulation, following \citet{finn2017maml}
+          and \citep{fallah2020convergence}:
   \end{itemize}
 
   \begin{equation*}

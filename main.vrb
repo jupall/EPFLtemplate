@@ -4,7 +4,7 @@
 import torch
 
 def maml_inner_loop(model, task, alpha=0.01):
-    """One step of gradient descent on a task."""
+    #One step of gradient descent on a task.
     loss = task.loss(model)
     grads = torch.autograd.grad(loss, model.parameters())
     adapted = [p - alpha * g for p, g in

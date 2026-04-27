@@ -289,10 +289,39 @@
 \setbeamerfont{bibliography entry location}{size=\footnotesize}
 \setbeamerfont{bibliography entry note}{size=\scriptsize}
 
+% ---------------------------------------------------------------
+% Citation style switch
+%
+% The default style is "plainnat" because it cooperates with
+% natbib and therefore supports BOTH idioms simultaneously:
+%
+%   \cite{key}    -> [3]                     (IEEE-like, numeric)
+%   \citep{key}   -> [3]   or  (Author 2017) (parenthesis style)
+%   \citet{key}   -> Author [3]              (textual style)
+%
+% The numeric vs.\ author-year shape is controlled by the natbib
+% load options in main.tex:
+%
+%   \usepackage[numbers,square,sort&compress]{natbib}  % IEEE
+%   \usepackage[authoryear]{natbib}                    % INFORMS / ML
+%
+% Override the .bst file with \setbibstyle{...} if needed:
+%   ieeetr   IEEE numeric, ordered by appearance (no \citet)
+%   plain    numeric, alphabetic                  (no \citet)
+%   plainnat author-year, full natbib support     (default)
+%   abbrvnat plainnat with abbreviated first names
+% ---------------------------------------------------------------
+\newcommand{\epfl@bibstyle}{plainnat}
+\newcommand{\setbibstyle}[1]{\renewcommand{\epfl@bibstyle}{#1}}
+
+% ---------------------------------------------------------------
+% Bibliography frame -- ONLY entries actually cited in the talk
+% are listed (no \nocite{*}). Pages overflow automatically thanks
+% to [allowframebreaks].
+% ---------------------------------------------------------------
 \newcommand{\bibliographyframe}[2][References]{%
   \begin{frame}[allowframebreaks,noframenumbering]{#1}%
-    \bibliographystyle{plain}%
-    \nocite{*}%
+    \bibliographystyle{\epfl@bibstyle}%
     \bibliography{#2}%
   \end{frame}%
 }
