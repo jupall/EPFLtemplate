@@ -1,5 +1,9 @@
 % ============================================================
 %  EPFL Beamer Template -- Walkthrough & Command Reference
+% This template was iteratively created by Julien Pallage with the help of Claude Code. 
+%
+% Feel free to fork it, modify it to your taste, and propose new features on the GitHub page. 
+% Best, - Julien
 % ============================================================
 %
 %  Compile with:   pdflatex main.tex   (run TWICE for overlays)
@@ -45,7 +49,7 @@
 % ---- Metadata ----
 \title{Template Walkthrough:\\Beamer for EPFL Presentations}
 \subtitle{Subtitle}
-\author{Jane Doe, John Smith}
+\author{Julien Pallage, John Smith}
 \institute{Institute or logo -- EPFL, Switzerland}
 \date{Date and place}
 
@@ -56,7 +60,7 @@
 % ============================================================
 % SLIDE 1 -- TITLE PAGE STYLE A (white background)
 % ============================================================
-% Style A reproduces the Moonshot template: white bg, red title
+% Style A reproduces the template: white bg, red title
 % box on the right, dark-gray role box bottom-left.
 %
 % Commands:
@@ -74,7 +78,7 @@
 % ============================================================
 % SLIDE 2 -- TITLE PAGE STYLE B (photo background)
 % ============================================================
-% Style B reproduces the CDC template: full-bleed photo, red
+% Style B reproduces the template: full-bleed photo, red
 % title strip across the middle, semi-transparent author box.
 %
 % Commands:
@@ -83,7 +87,9 @@
 %   The white EPFL logo is used automatically on dark backgrounds.
 % ============================================================
 \titlepagestyle{B}
-\titlepageimage{photo_julien_engelberg.jpeg}
+\titlepageimage{photo_julienPallage_engelberg.jpeg}
+% This picture has been taken by me, you should add your best picture from Switzerland. :-)
+
 
 \begin{frame}[plain]
   \titlepage
@@ -425,7 +431,7 @@ def maml_inner_loop(model, task, alpha=0.01):
   \vspace{0.4cm}
   Example: the attention mechanism was popularised
   by~\citefoot{vaswani2017attention}, while Adam~\citefoot{kingma2015adam}
-  remains a default optimiser.
+  remains a default optimiser. See \cite{boyd2004convex, nesterov1983accelerated} for background.
 
   \vspace{0.3cm}
   \begin{itemize}
