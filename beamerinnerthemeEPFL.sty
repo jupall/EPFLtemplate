@@ -210,21 +210,21 @@
   \begin{tikzpicture}[remember picture, overlay]
     % Section title, centered on the slide
     \node[anchor=center, text width=0.85\paperwidth, align=center,
-          font=\fontsize{26}{30}\selectfont\bfseries\color{EPFLDarkGray}]
+          font=\fontsize{15}{15}\selectfont\bfseries\color{EPFLDarkGray}, yshift=0.4cm]
       at (current page.center)
       {\insertsection};
 
     % Progress bar: thin, just underneath the title
     \epfl@progress
-    \pgfmathsetmacro{\epfl@barW}{0.6*\the\paperwidth/1cm}%
+    \pgfmathsetmacro{\epfl@barW}{0.4*\the\paperwidth/1cm}%
     \pgfmathsetmacro{\epfl@fillW}{\pgfmathresult*\epfl@barW}%
     % Background track
     \fill[EPFLLightGray!60]
-      ([xshift=-0.5*\epfl@barW cm, yshift=-1.4cm]current page.center)
+      ([xshift=-0.5*\epfl@barW cm, yshift=-0.2cm]current page.center)
       rectangle ++(\epfl@barW cm, 0.08cm);
     % Filled portion
     \fill[EPFLRed]
-      ([xshift=-0.5*\epfl@barW cm, yshift=-1.4cm]current page.center)
+      ([xshift=-0.5*\epfl@barW cm, yshift=-0.2cm]current page.center)
       rectangle ++(\epfl@fillW cm, 0.08cm);
   \end{tikzpicture}%
 }
