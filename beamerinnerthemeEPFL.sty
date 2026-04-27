@@ -172,4 +172,116 @@
 % ---- Block environments ----
 \setbeamertemplate{blocks}[rounded][shadow=false]
 
+% ---------------------------------------------------------------
+% SECTION PAGE -- shown automatically at every \section{...}
+%
+% Layout: white background, red horizontal strip across the
+% middle holding the section title; small "Section N" label and
+% the dimmed list of remaining sections (current one in red).
+%
+% The page is built inside a tikzpicture, so it is robust against
+% custom outer-theme content.
+% ---------------------------------------------------------------
+\setbeamertemplate{section page}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    % Red title strip (full width, upper-middle of slide)
+    \fill[EPFLRed]
+      ([yshift=-2.8cm]current page.north west)
+      rectangle
+      ([yshift=-4.6cm]current page.north east);
+
+    % "Section N" small label above the red strip
+    \node[anchor=south west,
+          font=\fontsize{11}{13}\selectfont\bfseries\color{EPFLDarkGray}]
+      at ([xshift=1.5cm, yshift=-2.7cm]current page.north west)
+      {Section \insertsectionnumber};
+
+    % Section title inside the red strip
+    \node[anchor=west, text width=12cm,
+          font=\fontsize{22}{26}\selectfont\bfseries\color{white},
+          inner xsep=0.5cm]
+      at ([xshift=1.0cm, yshift=-3.7cm]current page.north west)
+      {\insertsection};
+
+    % Mini outline (current section highlighted) below the strip
+    \node[anchor=north west,
+          font=\fontsize{9}{12}\selectfont]
+      at ([xshift=1.5cm, yshift=-5.2cm]current page.north west)
+      {%
+        \begin{minipage}{0.85\paperwidth}%
+        \tableofcontents[currentsection,
+                         sectionstyle=show/shaded,
+                         hideallsubsections]%
+        \end{minipage}%
+      };
+  \end{tikzpicture}%
+}
+
+% ---------------------------------------------------------------
+% TABLE OF CONTENTS (outline slide)
+%
+% Used for both the outline slide (\outlineframe) and the small
+% section list embedded in the section page above. EPFL styling:
+% red section number, dark-gray title; no boxes.
+% ---------------------------------------------------------------
+\setbeamertemplate{section in toc}{%
+  \leavevmode%
+  \hbox to 0.8cm{\hss\color{EPFLRed}\textbf{\inserttocsectionnumber.}}%
+  \color{EPFLDarkGray}\inserttocsection\par
+  \vskip2pt
+}
+\setbeamertemplate{section in toc shaded}[default][45]
+\setbeamertemplate{subsection in toc}{%
+  \leavevmode\leftskip=1.0cm%
+  \color{EPFLLightGray}\textbullet\ %
+  \color{EPFLDarkGray}\inserttocsubsection\par
+}
+
+% ---------------------------------------------------------------
+% \outlineframe[Title] -- shorthand for an outline slide that
+% lists the sections in the order they appear in the document.
+% ---------------------------------------------------------------
+\newcommand{\outlineframe}[1][Outline]{%
+  \begin{frame}{#1}%
+    \tableofcontents%
+  \end{frame}%
+}
+
+% ---------------------------------------------------------------
+% BIBLIOGRAPHY FRAME -- multi-slide references (metropolis-style)
+%
+%   \bibliographyframe[Title]{ref}
+%
+% Renders \bibliography{<arg>} inside a frame with
+% [allowframebreaks], so long bibliographies overflow onto extra
+% pages automatically. Items are typeset with a triangle marker
+% in EPFL red and the EPFLDarkGray body colour. Frame numbering
+% is suppressed (noframenumbering) so the slide-number sequence
+% in the headline is unaffected by reference pages.
+%
+% Example:
+%   \bibliographyframe{ref}
+%   \bibliographyframe[Further reading]{ref}
+% ---------------------------------------------------------------
+\setbeamertemplate{bibliography item}{%
+  \color{EPFLRed}\raisebox{0.05ex}{\scriptsize$\blacktriangleright$}%
+}
+\setbeamercolor{bibliography entry author}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry title}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry location}{fg=EPFLDarkGray}
+\setbeamercolor{bibliography entry note}{fg=EPFLLightGray}
+\setbeamerfont{bibliography item}{size=\footnotesize}
+\setbeamerfont{bibliography entry author}{size=\footnotesize, series=\bfseries}
+\setbeamerfont{bibliography entry title}{size=\footnotesize}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamerfont{bibliography entry note}{size=\scriptsize}
+
+\newcommand{\bibliographyframe}[2][References]{%
+  \begin{frame}[allowframebreaks,noframenumbering]{#1}%
+    \bibliographystyle{plain}%
+    \nocite{*}%
+    \bibliography{#2}%
+  \end{frame}%
+}
+
 \endinput

@@ -42,6 +42,38 @@
 \setbeamerfont{frametitle}{size=\large, series=\bfseries}
 \setbeamerfont{framesubtitle}{size=\normalsize, series=\mdseries}
 
+% ============================================================
+% SECTION SLIDES -- automatically inserted at every \section{...}
+%
+% Behaviour mirrors the metropolis theme: each \section command
+% inserts a full-page section slide rendered by the inner theme
+% template. Use [noframenumbering] so the section slide does not
+% perturb the slide-number sequence shown in the headline.
+%
+% To disable globally, redefine \AtBeginSection{} in your .tex.
+% ============================================================
+\AtBeginSection[]{%
+  \begin{frame}[plain,noframenumbering]
+    \sectionpage
+  \end{frame}%
+}
+
+% ============================================================
+% OVERLAY / ANIMATION HELPERS
+%
+% Beamer's \insertframenumber returns the current FRAME number
+% (it does not advance across overlays of the same frame), so
+% the headline page number stays put while you reveal content
+% with \pause, \uncover<n->{...}, \only<n>{...}, \alt<n>{}{},
+% or the [<+->] item-overlay shorthand. This mimics PowerPoint
+% animations: same slide, content appears step by step.
+%
+% The line below makes the default for all itemize/enumerate
+% lists *not* reveal items one-by-one. To opt in for a single
+% list, add the explicit overlay specification:
+%     \begin{itemize}[<+->] ... \end{itemize}
+% ============================================================
+
 \mode<all>
 
 \endinput

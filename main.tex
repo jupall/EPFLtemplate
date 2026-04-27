@@ -91,7 +91,29 @@
 
 
 % ============================================================
-% SLIDE 3 -- Basic text and bullet points
+% OUTLINE SLIDE
+% ============================================================
+% \outlineframe[Title] is provided by the EPFL inner theme.
+% It renders a styled \tableofcontents that lists every
+% \section{...} declared anywhere in the document, in the order
+% they appear. No manual maintenance required.
+%
+% Default title is "Outline"; override via the optional argument.
+% ============================================================
+\outlineframe
+
+
+% ============================================================
+% SECTION 1 -- The \section command auto-inserts an EPFL-styled
+% section page (red strip with the section title plus a small
+% mini-outline that highlights the current section). This mimics
+% the metropolis theme's section slides.
+% ============================================================
+\section{Content Slides}
+
+
+% ============================================================
+% SLIDE -- Basic text and bullet points
 % ============================================================
 \begin{frame}
   \frametitle{Basic Slide with Bullet Points}
@@ -121,7 +143,7 @@
   \frametitle{Mathematics}
 
   \begin{itemize}
-    \item Expected risk minimisation:
+    \item Expected risk minimisation~\cite{robbins1951stochastic}:
   \end{itemize}
 
   \begin{equation*}
@@ -129,7 +151,7 @@
   \end{equation*}
 
   \begin{itemize}
-    \item One-step MAML reformulation:
+    \item One-step MAML reformulation~\cite{finn2017maml,fallah2020convergence}:
   \end{itemize}
 
   \begin{equation*}
@@ -289,13 +311,21 @@ def maml_inner_loop(model, task, alpha=0.01):
 \end{frame}
 
 
+\section{Animations}
+
+
 % ============================================================
-% SLIDE 10 -- Overlay / animation
+% SLIDE -- Overlay / animation (PowerPoint-like reveal)
+% ============================================================
+% The slide-number in the headline does NOT advance while the
+% audience steps through these overlays: \insertframenumber
+% returns the FRAME index, not the page index. This is what
+% makes the effect feel like a single animated slide.
 % ============================================================
 \begin{frame}
   \frametitle{Step-by-Step Overlays}
 
-  Overlays let you reveal content incrementally:
+  Overlays let you reveal content incrementally on a single slide:
 
   \begin{enumerate}
     \item<1-> Define the task distribution $p$
@@ -315,7 +345,60 @@ def maml_inner_loop(model, task, alpha=0.01):
 
 
 % ============================================================
-% SLIDE 11 -- Colour palette reference
+% SLIDE -- Animation toolkit
+% ============================================================
+% Three overlay primitives, all sharing one frame number:
+%   \uncover<n->{...}  reserves space, fades content in
+%   \only<n>{...}      shows only on listed overlays (no space)
+%   \alt<n>{A}{B}      swaps content A->B at overlay n
+%   [<+->]             auto-incrementing per item (metropolis-style)
+% ============================================================
+\begin{frame}
+  \frametitle{Animation Toolkit}
+
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLRed}{Auto-stepping list}}\\
+      {\small\texttt{[<+->]} reveals one item per click:}
+
+      \begin{itemize}[<+->]
+        \item Compute gradient $\nabla f_i(w)$
+        \item Inner update $w' = w - \alpha \nabla f_i(w)$
+        \item Outer loss $f_i(w')$
+        \item Meta-gradient backprop
+      \end{itemize}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLTeal}{In-place swap}}\\
+      {\small\texttt{\textbackslash alt<n>\{A\}\{B\}} swaps text:}
+
+      \vspace{0.2cm}
+      Status: \alt<2->{\alert{converged}}{running\dots}
+
+      \vspace{0.4cm}
+      \textbf{\textcolor{EPFLTeal}{Reserve vs.\ skip space}}\\
+      {\small\texttt{\textbackslash uncover} keeps the slot;
+              \texttt{\textbackslash only} doesn't:}
+
+      \vspace{0.2cm}
+      \uncover<3->{\fbox{visible from overlay 3}}
+    \end{column}
+  \end{columns}
+
+  \vspace{0.3cm}
+  {\footnotesize\textcolor{EPFLDarkGray}{%
+    The slide-number in the top-right stays the same while you
+    click through these overlays --- the audience perceives one
+    animated slide.}}
+\end{frame}
+
+
+\section{Reference}
+
+
+% ============================================================
+% SLIDE -- Colour palette reference
 % ============================================================
 \begin{frame}
   \frametitle{EPFL Colour Palette Reference}
@@ -354,8 +437,8 @@ def maml_inner_loop(model, task, alpha=0.01):
 \begin{frame}
   \frametitle{Quick Reference}
 
-  \small
-  \begin{tabular}{@{}p{4.5cm} p{7cm}@{}}
+  \footnotesize
+  \begin{tabular}{@{}p{4.5cm} p{8.5cm}@{}}
     \toprule
     \textbf{What} & \textbf{Command} \\
     \midrule
@@ -382,9 +465,43 @@ def maml_inner_loop(model, task, alpha=0.01):
     Frametitle size
       & edit \texttt{beamerthemeEPFL.sty}, line
         with \texttt{frametitle} \\
+    Section slide (auto)
+      & \texttt{\textbackslash section\{Title\}} \\
+    Outline slide
+      & \texttt{\textbackslash outlineframe} or
+        \texttt{\textbackslash outlineframe[Plan]} \\
+    Auto-stepping list
+      & \texttt{\textbackslash begin\{itemize\}[<+->]} \\
+    Reserve space (fade)
+      & \texttt{\textbackslash uncover<2->\{...\}} \\
+    Replace content
+      & \texttt{\textbackslash alt<2->\{new\}\{old\}} \\
+    Bibliography (multi-slide)
+      & \texttt{\textbackslash bibliographyframe\{ref\}} \\
     \bottomrule
   \end{tabular}
 \end{frame}
+
+
+% ============================================================
+% REFERENCES SECTION
+% ============================================================
+% \bibliographyframe[Title]{bibfile} renders the bibliography
+% inside a frame with [allowframebreaks], so a long reference
+% list automatically flows onto additional slides.
+%
+% \nocite{*} (inside the helper) includes every entry in
+% ref.bib, even those not cited in the body.
+%
+% Build sequence:
+%   pdflatex main      -> writes main.aux
+%   bibtex   main      -> resolves citations
+%   pdflatex main      -> typesets bibliography
+%   pdflatex main      -> resolves cross-references
+% ============================================================
+\section{References}
+
+\bibliographyframe{ref}
 
 
 \end{document}

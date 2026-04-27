@@ -1,0 +1,42 @@
+\begin{thebibliography}{1}
+
+\bibitem{boyd2004convex}
+Stephen Boyd and Lieven Vandenberghe.
+\newblock {\em Convex Optimization}.
+\newblock Cambridge University Press, 2004.
+
+\bibitem{fallah2020convergence}
+Alireza Fallah, Aryan Mokhtari, and Asuman Ozdaglar.
+\newblock On the convergence theory of gradient-based model-agnostic
+  meta-learning algorithms.
+\newblock {\em AISTATS}, 2020.
+
+\bibitem{finn2017maml}
+Chelsea Finn, Pieter Abbeel, and Sergey Levine.
+\newblock Model-agnostic meta-learning for fast adaptation of deep networks.
+\newblock {\em Proceedings of the 34th International Conference on Machine
+  Learning}, pages 1126--1135, 2017.
+
+\bibitem{kingma2015adam}
+Diederik~P. Kingma and Jimmy Ba.
+\newblock Adam: A method for stochastic optimization.
+\newblock In {\em International Conference on Learning Representations}, 2015.
+
+\bibitem{nesterov1983accelerated}
+Yurii Nesterov.
+\newblock A method for solving the convex programming problem with convergence
+  rate $o(1/k^2)$.
+\newblock {\em Doklady Akademii Nauk SSSR}, 269:543--547, 1983.
+
+\bibitem{robbins1951stochastic}
+Herbert Robbins and Sutton Monro.
+\newblock A stochastic approximation method.
+\newblock {\em Annals of Mathematical Statistics}, 22(3):400--407, 1951.
+
+\bibitem{vaswani2017attention}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, Lukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock In {\em Advances in Neural Information Processing Systems}, 2017.
+
+\end{thebibliography}

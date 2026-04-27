@@ -1,0 +1,20 @@
+\frametitle{Code Listings}
+
+\begin{lstlisting}[language=Python]
+import torch
+
+def maml_inner_loop(model, task, alpha=0.01):
+    """One step of gradient descent on a task."""
+    loss = task.loss(model)
+    grads = torch.autograd.grad(loss, model.parameters())
+    adapted = [p - alpha * g for p, g in
+               zip(model.parameters(), grads)]
+    return adapted
+\end{lstlisting}
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item Use \texttt{[fragile]} on frames containing listings
+    \item Colours are mapped to
+          \texttt{EPFLDarkTeal}, \texttt{EPFLRed}
+  \end{itemize}
