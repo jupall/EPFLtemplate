@@ -341,14 +341,18 @@
   \begingroup
     \renewcommand\thefootnote{}%
     \footnotetext{%
-      {\tiny\color{EPFLLightGray}\bibentry{#1}}%
+      {\tiny\color{EPFLLightGray}[\citenum{#1}]~\bibentry{#1}}%
     }%
   \endgroup
 }
 
-% Suppress the footnote separator rule and align footnote text
-% flush left with the slide body.
-\renewcommand{\footnoterule}{}
+% Short light-gray footnote separator, ~3cm wide, drawn flush left.
+\renewcommand{\footnoterule}{%
+  \kern-3pt%
+  \hbox to \textwidth{\color{EPFLLightGray}%
+    \vrule width 3cm height 0.4pt\hfil}%
+  \kern2.6pt%
+}
 \setbeamertemplate{footnote}{%
   \parindent 0em\noindent%
   \raggedright\insertfootnotetext\par
