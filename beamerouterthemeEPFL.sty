@@ -34,7 +34,7 @@
 \setbeamertemplate{headline}{%
   \leavevmode%
   \begin{tikzpicture}[remember picture, overlay]
-    % -- shared y-coordinate for all three elements --
+    % -- shared y-coordinate for the headline elements --
     \path (current page.north west) ++(0,\epfl@headlineY) coordinate (HL);
     % EPFL logo (left)
     \node[anchor=north west, inner sep=0pt]
@@ -46,24 +46,27 @@
       at ([xshift=1.7cm, yshift=-0.08cm] HL)
       {\usebeamerfont{frametitle}%
        \ifdefined\insertframetitle\insertframetitle\fi};
-    % Slide number (right edge)
-    \node[anchor=north east, inner sep=0pt,
-          text=EPFLDarkGray,
-          font=\fontsize{7}{8}\selectfont]
-      at ([xshift=-0.4cm] HL -| current page.north east)
-      {\insertframenumber};
   \end{tikzpicture}%
   \vskip0.75cm%
 }
 
 % ---------------------------------------------------------------
-% Footline: small red square, bottom-left
+% Footline: small red square (bottom-left) + slide number
+% (bottom-right). Both share the same vertical baseline so the
+% page number lines up horizontally with the red square.
 % ---------------------------------------------------------------
 \setbeamertemplate{footline}{%
   \begin{tikzpicture}[remember picture, overlay]
+    % Red square (bottom-left)
     \fill[EPFLRed]
       ([xshift=0.35cm, yshift=0.25cm]current page.south west)
       rectangle ++(0.12cm, 0.12cm);
+    % Slide number (bottom-right), centered on the square's height
+    \node[anchor=east, inner sep=0pt,
+          text=EPFLDarkGray,
+          font=\fontsize{7}{8}\selectfont]
+      at ([xshift=-0.4cm, yshift=0.31cm]current page.south east)
+      {\insertframenumber};
   \end{tikzpicture}%
   \vskip10pt%
 }
