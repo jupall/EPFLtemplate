@@ -27,14 +27,6 @@
 \usepackage{graphicx}
 \usepackage{hyperref}
 \usepackage{listings}
-% ---- Citation style ----
-% natbib enables \citep{key} (parenthetical, "(Author, year)") and
-% \citet{key} (textual, "Author (year)") — the style used in
-% INFORMS and ML journals. Plain \cite{key} continues to work and
-% renders numerically (IEEE-style) when paired with the default
-% \setbibstyle{ieeetr} from the EPFL theme. Switch to author-year
-% with \setbibstyle{plainnat} or \setbibstyle{abbrvnat}.
-\usepackage[numbers,square,sort&compress]{natbib}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, positioning, calc}
 
@@ -159,8 +151,8 @@
   \end{equation*}
 
   \begin{itemize}
-    \item One-step MAML reformulation, following \citet{finn2017maml}
-          and \citep{fallah2020convergence}:
+    \item One-step MAML reformulation, following
+          \cite{finn2017maml,fallah2020convergence}:
   \end{itemize}
 
   \begin{equation*}
@@ -403,6 +395,47 @@ def maml_inner_loop(model, task, alpha=0.01):
 \end{frame}
 
 
+% ============================================================
+% SLIDE -- Citations with footnoted full entry
+% ============================================================
+% \citefoot{key} is provided by the EPFL inner theme. It prints
+% the IEEE [n] marker INLINE (just like \cite{key}) AND places
+% the full bibliography entry as a tiny, light-gray footnote at
+% the bottom of the current frame. Useful when you want the
+% audience to see the reference without flipping to the back.
+%
+% Usage:
+%   Plain inline only:           \cite{key}
+%   Inline + bottom-of-slide:    \citefoot{key}
+%
+% Multiple keys: call \citefoot once per key (one footnote each),
+% or fall back to \cite{a,b,c} if you only want the [n] markers.
+% ============================================================
+\begin{frame}
+  \frametitle{Citations with Footnoted Reference}
+
+  \begin{itemize}
+    \item Use \texttt{\textbackslash cite\{key\}} for a plain
+          IEEE-style \texttt{[n]} marker.
+    \item Use \texttt{\textbackslash citefoot\{key\}} when you
+          want the marker \emph{and} the full reference printed
+          as a small footnote at the bottom of the slide.
+  \end{itemize}
+
+  \vspace{0.4cm}
+  Example: the attention mechanism was popularised
+  by~\citefoot{vaswani2017attention}, while Adam~\citefoot{kingma2015adam}
+  remains a default optimiser.
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item Footnotes appear in \textcolor{EPFLLightGray}{\tiny light-gray tiny font}, with no marker and no separating rule.
+    \item Reference numbers stay synchronised with the bibliography
+          slide at the end of the deck.
+  \end{itemize}
+\end{frame}
+
+
 \section*{Reference}
 
 
@@ -499,6 +532,10 @@ def maml_inner_loop(model, task, alpha=0.01):
       & \texttt{\textbackslash alt<2->\{new\}\{old\}} \\
     Bibliography (multi-slide)
       & \texttt{\textbackslash bibliographyframe\{ref\}} \\
+    Cite (inline only)
+      & \texttt{\textbackslash cite\{key\}} \\
+    Cite + footnote entry
+      & \texttt{\textbackslash citefoot\{key\}} \\
     \bottomrule
   \end{tabular}
 \end{frame}

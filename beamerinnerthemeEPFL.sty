@@ -16,6 +16,18 @@
 \RequirePackage{tikz}
 \RequirePackage{graphicx}
 
+% natbib (numeric IEEE mode). Loaded with [numbers,square,
+% sort&compress] so \cite{a,b,c} renders as [1,3,7]. The
+% bibliography uses IEEEtranN.bst (full IEEE journal style).
+\RequirePackage[numbers,square,sort&compress]{natbib}
+% bibentry lets \bibentry{key} expand to the full bibliography
+% entry of <key>, which we use inside footnotes for \citefoot.
+% \nobibliography* primes bibentry without emitting \bibdata, so
+% the regular \bibliography{ref} call in \bibliographyframe still
+% works; without the star we'd get a duplicate-\bibdata error.
+\RequirePackage{bibentry}
+\AtBeginDocument{\nobibliography*}
+
 % ---- style selector (A or B) ----
 \def\epfl@titlestyle{A}
 \newcommand{\titlepagestyle}[1]{\def\epfl@titlestyle{#1}}
@@ -290,29 +302,12 @@
 \setbeamerfont{bibliography entry note}{size=\scriptsize}
 
 % ---------------------------------------------------------------
-% Citation style switch
-%
-% The default style is "plainnat" because it cooperates with
-% natbib and therefore supports BOTH idioms simultaneously:
-%
-%   \cite{key}    -> [3]                     (IEEE-like, numeric)
-%   \citep{key}   -> [3]   or  (Author 2017) (parenthesis style)
-%   \citet{key}   -> Author [3]              (textual style)
-%
-% The numeric vs.\ author-year shape is controlled by the natbib
-% load options in main.tex:
-%
-%   \usepackage[numbers,square,sort&compress]{natbib}  % IEEE
-%   \usepackage[authoryear]{natbib}                    % INFORMS / ML
-%
-% Override the .bst file with \setbibstyle{...} if needed:
-%   ieeetr   IEEE numeric, ordered by appearance (no \citet)
-%   plain    numeric, alphabetic                  (no \citet)
-%   plainnat author-year, full natbib support     (default)
-%   abbrvnat plainnat with abbreviated first names
+% Bibliography style file used by \bibliographyframe.
+% IEEEtranN is IEEE numeric formatted for natbib; pairs with the
+% [numbers,square,sort&compress] options above so the in-text
+% [n] markers and the final reference list agree.
 % ---------------------------------------------------------------
-\newcommand{\epfl@bibstyle}{plainnat}
-\newcommand{\setbibstyle}[1]{\renewcommand{\epfl@bibstyle}{#1}}
+\newcommand{\epfl@bibstyle}{IEEEtranN}
 
 % ---------------------------------------------------------------
 % Bibliography frame -- ONLY entries actually cited in the talk
@@ -324,6 +319,39 @@
     \bibliographystyle{\epfl@bibstyle}%
     \bibliography{#2}%
   \end{frame}%
+}
+
+% ---------------------------------------------------------------
+% \citefoot{key}  -- inline [n] citation + small light-gray
+%                    footnote at the bottom of the slide carrying
+%                    the FULL bibliography entry of <key>.
+%
+% Implementation notes:
+%   - \cite{key} prints the IEEE-style [n] inline.
+%   - \footnotetext (no marker thanks to renewcommand of
+%     \thefootnote) places the entry at the bottom of the frame.
+%   - \bibentry{key} (from the bibentry package) expands to the
+%     formatted bibliography entry of <key>; \nobibliography
+%     above primes it for the whole document.
+%   - The footnote is rendered \tiny in EPFLLightGray, with no
+%     reference mark, no rule, and no leading hspace.
+% ---------------------------------------------------------------
+\newcommand{\citefoot}[1]{%
+  \cite{#1}%
+  \begingroup
+    \renewcommand\thefootnote{}%
+    \footnotetext{%
+      {\tiny\color{EPFLLightGray}\bibentry{#1}}%
+    }%
+  \endgroup
+}
+
+% Suppress the footnote separator rule and align footnote text
+% flush left with the slide body.
+\renewcommand{\footnoterule}{}
+\setbeamertemplate{footnote}{%
+  \parindent 0em\noindent%
+  \raggedright\insertfootnotetext\par
 }
 
 \endinput
