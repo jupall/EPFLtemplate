@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.21)  27 APR 2026 17:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.21)  27 APR 2026 18:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -774,6 +774,7 @@ s/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))) (./beamerinnerthemeEPFL.sty
 Package: beamerinnerthemeEPFL 2025/10/17 EPFL inner theme
+\c@epfl@mainend=\count367
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/beamer/beamerfontthemeprofessiona
 lfonts.sty))
@@ -789,26 +790,26 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen322
 \cmidrulekern=\dimen323
 \defaultaddspace=\dimen324
-\@cmidla=\count367
-\@cmidlb=\count368
+\@cmidla=\count368
+\@cmidlb=\count369
 \@aboverulesep=\dimen325
 \@belowrulesep=\dimen326
-\@thisruleclass=\count369
-\@lastruleclass=\count370
+\@thisruleclass=\count370
+\@lastruleclass=\count371
 \@thisrulewidth=\dimen327
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
-\lst@mode=\count371
+\lst@mode=\count372
 \lst@gtempboxa=\box83
 \lst@token=\toks48
-\lst@length=\count372
+\lst@length=\count373
 \lst@currlwidth=\dimen328
-\lst@column=\count373
-\lst@pos=\count374
+\lst@column=\count374
+\lst@pos=\count375
 \lst@lostspace=\dimen329
 \lst@width=\dimen330
-\lst@newlines=\count375
-\lst@lineno=\count376
+\lst@newlines=\count376
+\lst@lineno=\count377
 \lst@maxwidth=\dimen331
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
@@ -816,8 +817,8 @@ File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count377
-\lst@skipnumbers=\count378
+\c@lstnumber=\count378
+\lst@skipnumbers=\count379
 \lst@framebox=\box84
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
@@ -850,7 +851,7 @@ File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count379
+\l__color_backend_stack_int=\count380
 )
 (./main.aux)
 \openout1 = `main.aux'.
@@ -910,16 +911,16 @@ LaTeX Font Info:    ... okay on input line 54.
 
 (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count380
+\scratchcounter=\count381
 \scratchdimen=\dimen336
 \scratchbox=\box85
-\nofMPsegments=\count381
-\nofMParguments=\count382
+\nofMPsegments=\count382
+\nofMParguments=\count383
 \everyMPshowfont=\toks49
-\MPscratchCnt=\count383
+\MPscratchCnt=\count384
 \MPscratchDim=\dimen337
-\MPnumerator=\count384
-\makeMPintoPDFobject=\count385
+\MPnumerator=\count385
+\makeMPintoPDFobject=\count386
 \everyMPtoPDFconversion=\toks50
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -961,7 +962,7 @@ Dictionary: translator-numbers-dictionary, Language: English
 tionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 )
-\c@lstlisting=\count386
+\c@lstlisting=\count387
  (./main.nav)
 <epfl-logo-red.png, id=29, 612.3678pt x 265.2309pt>
 File: epfl-logo-red.png Graphic file (type png)
@@ -1027,25 +1028,33 @@ File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 112.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- (./main.toc)
-LaTeX Font Info:    Trying to load font information for U+msa on input line 112
-.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 112
-.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) [4
+LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <26> not available
+(Font)              size <24.88> substituted on input line 112.
+
+
+LaTeX Font Warning: Font shape `OT1/cmss/bx/n' in size <26> not available
+(Font)              size <24.88> substituted on input line 112.
+
+[4
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 136.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 136
+.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 136
+.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
 LaTeX Font Info:    Trying to load font information for OMS+cmtt on input line 
 136.
 LaTeX Font Info:    No file OMScmtt.fd. on input line 136.
@@ -1153,7 +1162,7 @@ File: epfl-logo-red.png Graphic file (type png)
 Package pdftex.def Info: epfl-logo-red.png  used on input line 314.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
-(./main.toc) [12
+[12
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
@@ -1224,7 +1233,7 @@ File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 397.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- (./main.toc) [21
+ [21
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
@@ -1235,8 +1244,7 @@ File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 431.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-
-[22
+ [22
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
@@ -1256,31 +1264,26 @@ Package pdftex.def Info: epfl-logo-red.png  used on input line 483.
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 502.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 512.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- (./main.toc) [24
+ [24
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 504.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 514.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- (./main.bbl
-
-LaTeX Font Warning: Font shape `OT1/cmss/bx/it' undefined
-(Font)              using `OT1/cmss/bx/n' instead on input line 5.
-
-)
+ (./main.bbl)
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 504.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 514.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [25
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 504.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 514.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [26
 
@@ -1312,11 +1315,11 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: E24AE1671EEE50F50C62677C3E36E178;390.
  ) 
 Here is how much of TeX's memory you used:
- 27662 strings out of 467525
- 541693 string characters out of 5418982
- 1190973 words of memory out of 5000000
- 55966 multiletter control sequences out of 15000+600000
- 644409 words of font info for 104 fonts, out of 8000000 for 9000
+ 27665 strings out of 467525
+ 541912 string characters out of 5418982
+ 1190916 words of memory out of 5000000
+ 55982 multiletter control sequences out of 15000+600000
+ 642926 words of font info for 98 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,18n,123p,379b,1388s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
@@ -1331,22 +1334,21 @@ exlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/local/te
 xlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/local/tex
 live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss17.pfb></usr/local/texl
 ive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/local/texliv
-e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss9.pfb></usr/local/texlive/
-2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb></usr/local/texlive
-/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi10.pfb></usr/local/texlive
-/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi12.pfb></usr/local/texlive
-/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/
-2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/20
-26/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2026
-/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2026/
-texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/local/texlive/2026/t
-exmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/local/texlive/2026/tex
-mf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2026
-/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (26 pages, 1841988 bytes).
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi10.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi12.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texliv
+e/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/
+2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/20
+26/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/local/texlive/2026
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/local/texlive/2026/t
+exmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/20
+26/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (26 pages, 1833552 bytes).
 PDF statistics:
- 351 PDF objects out of 1000 (max. 8388607)
- 258 compressed objects within 3 object streams
+ 330 PDF objects out of 1000 (max. 8388607)
+ 239 compressed objects within 3 object streams
  64 named destinations out of 1000 (max. 500000)
  108 words of extra memory for PDF output out of 10000 (max. 10000000)
 

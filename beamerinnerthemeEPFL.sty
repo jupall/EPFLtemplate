@@ -175,45 +175,57 @@
 % ---------------------------------------------------------------
 % SECTION PAGE -- shown automatically at every \section{...}
 %
-% Layout: white background, red horizontal strip across the
-% middle holding the section title; small "Section N" label and
-% the dimmed list of remaining sections (current one in red).
+% Minimalist layout: section title centered in the middle of the
+% slide, with a thin progress bar just underneath that tracks the
+% reader's position through the *body* of the talk. Appendices
+% and the references section are excluded from the denominator.
 %
-% The page is built inside a tikzpicture, so it is robust against
-% custom outer-theme content.
+% Mark the boundary between body and back-matter with
+%   \mainend
+% (typically placed just before \appendix or \section{References}).
+% If \mainend is never called, the progress bar uses
+% \inserttotalframenumber as the denominator.
 % ---------------------------------------------------------------
+
+% --- counter that freezes the "main content" frame count ------
+\newcounter{epfl@mainend}
+\setcounter{epfl@mainend}{0}
+\newcommand{\mainend}{%
+  \immediate\write\@auxout{%
+    \string\setcounter{epfl@mainend}{\the\value{framenumber}}%
+  }%
+}
+
+% --- progress fraction in [0,1] -------------------------------
+\newcommand{\epfl@progress}{%
+  \ifnum\value{epfl@mainend}>0
+    \pgfmathparse{\value{framenumber}/\value{epfl@mainend}}%
+  \else
+    \pgfmathparse{\value{framenumber}/\inserttotalframenumber}%
+  \fi
+  \ifdim\pgfmathresult pt>1pt \def\pgfmathresult{1}\fi
+}
+
 \setbeamertemplate{section page}{%
   \begin{tikzpicture}[remember picture, overlay]
-    % Red title strip (full width, upper-middle of slide)
-    \fill[EPFLRed]
-      ([yshift=-2.8cm]current page.north west)
-      rectangle
-      ([yshift=-4.6cm]current page.north east);
-
-    % "Section N" small label above the red strip
-    \node[anchor=south west,
-          font=\fontsize{11}{13}\selectfont\bfseries\color{EPFLDarkGray}]
-      at ([xshift=1.5cm, yshift=-2.7cm]current page.north west)
-      {Section \insertsectionnumber};
-
-    % Section title inside the red strip
-    \node[anchor=west, text width=12cm,
-          font=\fontsize{22}{26}\selectfont\bfseries\color{white},
-          inner xsep=0.5cm]
-      at ([xshift=1.0cm, yshift=-3.7cm]current page.north west)
+    % Section title, centered on the slide
+    \node[anchor=center, text width=0.85\paperwidth, align=center,
+          font=\fontsize{26}{30}\selectfont\bfseries\color{EPFLDarkGray}]
+      at (current page.center)
       {\insertsection};
 
-    % Mini outline (current section highlighted) below the strip
-    \node[anchor=north west,
-          font=\fontsize{9}{12}\selectfont]
-      at ([xshift=1.5cm, yshift=-5.2cm]current page.north west)
-      {%
-        \begin{minipage}{0.85\paperwidth}%
-        \tableofcontents[currentsection,
-                         sectionstyle=show/shaded,
-                         hideallsubsections]%
-        \end{minipage}%
-      };
+    % Progress bar: thin, just underneath the title
+    \epfl@progress
+    \pgfmathsetmacro{\epfl@barW}{0.6*\the\paperwidth/1cm}%
+    \pgfmathsetmacro{\epfl@fillW}{\pgfmathresult*\epfl@barW}%
+    % Background track
+    \fill[EPFLLightGray!60]
+      ([xshift=-0.5*\epfl@barW cm, yshift=-1.4cm]current page.center)
+      rectangle ++(\epfl@barW cm, 0.08cm);
+    % Filled portion
+    \fill[EPFLRed]
+      ([xshift=-0.5*\epfl@barW cm, yshift=-1.4cm]current page.center)
+      rectangle ++(\epfl@fillW cm, 0.08cm);
   \end{tikzpicture}%
 }
 
@@ -226,7 +238,8 @@
 % ---------------------------------------------------------------
 \setbeamertemplate{section in toc}{%
   \leavevmode%
-  \hbox to 0.8cm{\hss\color{EPFLRed}\textbf{\inserttocsectionnumber.}}%
+  \hbox to 0.6cm{\color{EPFLRed}\textbf{\inserttocsectionnumber.}\hss}%
+  \hspace{0.4cm}%
   \color{EPFLDarkGray}\inserttocsection\par
   \vskip2pt
 }
@@ -271,7 +284,7 @@
 \setbeamercolor{bibliography entry location}{fg=EPFLDarkGray}
 \setbeamercolor{bibliography entry note}{fg=EPFLLightGray}
 \setbeamerfont{bibliography item}{size=\footnotesize}
-\setbeamerfont{bibliography entry author}{size=\footnotesize, series=\bfseries}
+\setbeamerfont{bibliography entry author}{size=\footnotesize, series=\mdseries}
 \setbeamerfont{bibliography entry title}{size=\footnotesize}
 \setbeamerfont{bibliography entry location}{size=\footnotesize}
 \setbeamerfont{bibliography entry note}{size=\scriptsize}
