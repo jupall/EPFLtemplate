@@ -1,0 +1,53 @@
+% ============================================================
+% beamercolorthemeEPFL.sty
+% Color theme reproducing the EPFL "New Colors 2019" palette.
+% ============================================================
+\ProvidesPackage{beamercolorthemeEPFL}[2025/10/17 EPFL color theme]
+
+% ---- EPFL brand colours ----
+\definecolor{EPFLRed}{HTML}{E30613}       % accent1 – primary red
+\definecolor{EPFLDarkGray}{HTML}{413C3A}  % dk1/dk2 – text colour
+\definecolor{EPFLTeal}{HTML}{00A79F}      % accent2
+\definecolor{EPFLDarkTeal}{HTML}{007480}  % accent4
+\definecolor{EPFLSalmon}{HTML}{F39869}    % accent5
+\definecolor{EPFLDarkRed}{HTML}{B51F1F}   % accent6
+\definecolor{EPFLLightGray}{HTML}{CAC7C7} % lt2
+\definecolor{EPFLPink}{HTML}{ED6E9C}      % hlink
+\definecolor{EPFLBlue}{HTML}{4F8FCC}      % folHlink
+
+% ---- Beamer colour mappings ----
+\setbeamercolor{normal text}{fg=EPFLDarkGray, bg=white}
+\setbeamercolor{structure}{fg=EPFLRed}
+\setbeamercolor{alerted text}{fg=EPFLRed}
+\setbeamercolor{example text}{fg=EPFLTeal}
+
+% Frametitle: bold dark text, white background
+\setbeamercolor{frametitle}{fg=EPFLDarkGray, bg=white}
+
+% Title slide
+\setbeamercolor{title}{fg=white, bg=EPFLRed}
+\setbeamercolor{subtitle}{fg=white, bg=EPFLDarkGray}
+\setbeamercolor{author}{fg=EPFLDarkGray}
+\setbeamercolor{institute}{fg=EPFLDarkGray}
+\setbeamercolor{date}{fg=EPFLDarkGray}
+
+% Items
+\setbeamercolor{item}{fg=EPFLDarkGray}
+\setbeamercolor{subitem}{fg=EPFLDarkGray}
+\setbeamercolor{subsubitem}{fg=EPFLDarkGray}
+\setbeamercolor{itemize item}{fg=EPFLDarkGray}
+\setbeamercolor{itemize subitem}{fg=EPFLDarkGray}
+
+% Blocks
+\setbeamercolor{block title}{fg=white, bg=EPFLRed}
+\setbeamercolor{block body}{fg=EPFLDarkGray, bg=EPFLRed!5}
+\setbeamercolor{block title alerted}{fg=white, bg=EPFLDarkRed}
+\setbeamercolor{block body alerted}{fg=EPFLDarkGray, bg=EPFLDarkRed!5}
+\setbeamercolor{block title example}{fg=white, bg=EPFLTeal}
+\setbeamercolor{block body example}{fg=EPFLDarkGray, bg=EPFLTeal!5}
+
+% Footer / page number
+\setbeamercolor{page number in head/foot}{fg=EPFLDarkGray}
+\setbeamercolor{footline}{fg=EPFLDarkGray}
+
+\endinput

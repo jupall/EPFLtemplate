@@ -1,0 +1,390 @@
+% ============================================================
+%  EPFL Beamer Template -- Walkthrough & Command Reference
+% ============================================================
+%
+%  Compile with:   pdflatex main.tex   (run TWICE for overlays)
+%
+%  Required files alongside this .tex:
+%
+%      beamerthemeEPFL.sty          (master theme)
+%      beamercolorthemeEPFL.sty     (EPFL colour palette)
+%      beamerouterthemeEPFL.sty     (logo, headline, footline)
+%      beamerinnerthemeEPFL.sty     (title pages, blocks, items)
+%      epfl-logo-red.png            (red logo for white slides)
+%      epfl-logo-white.png          (white logo for photo slides)
+%      campus-placeholder.jpg       (background for Style B demo)
+%
+% ============================================================
+
+\documentclass[aspectratio=169, 12pt]{beamer}
+
+% ---- Load the EPFL theme ----
+\usetheme{EPFL}
+
+% ---- Useful packages ----
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+% ---- Code listing style ----
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  keywordstyle=\color{EPFLDarkTeal}\bfseries,
+  commentstyle=\color{EPFLLightGray},
+  stringstyle=\color{EPFLRed},
+  backgroundcolor=\color{EPFLDarkGray!5},
+  frame=single,
+  rulecolor=\color{EPFLLightGray},
+  breaklines=true,
+}
+
+% ---- Metadata ----
+\title{Template Walkthrough:\\Beamer for EPFL Presentations}
+\subtitle{Presenter}
+\author{Jane Doe, John Smith}
+\institute{NCCR Automation -- EPFL, Switzerland}
+\date{Theory Moonshot, 17.10.2025}
+
+
+% ============================================================
+\begin{document}
+
+% ============================================================
+% SLIDE 1 -- TITLE PAGE STYLE A (white background)
+% ============================================================
+% Style A reproduces the Moonshot template: white bg, red title
+% box on the right, dark-gray role box bottom-left.
+%
+% Commands:
+%   \titlepagestyle{A}            -- select Style A (default)
+%   \title{...}  \author{...}    -- set content
+%   \subtitle{Presenter}         -- text in the gray box
+% ============================================================
+\titlepagestyle{A}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+
+% ============================================================
+% SLIDE 2 -- TITLE PAGE STYLE B (photo background)
+% ============================================================
+% Style B reproduces the CDC template: full-bleed photo, red
+% title strip across the middle, semi-transparent author box.
+%
+% Commands:
+%   \titlepagestyle{B}            -- select Style B
+%   \titlepageimage{photo.jpg}    -- set the background image
+%   The white EPFL logo is used automatically on dark backgrounds.
+% ============================================================
+\titlepagestyle{B}
+\titlepageimage{photo_julien_engelberg.jpeg}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+
+% ============================================================
+% SLIDE 3 -- Basic text and bullet points
+% ============================================================
+\begin{frame}
+  \frametitle{Basic Slide with Bullet Points}
+
+  \begin{itemize}
+    \item First-level item with \textbf{bold emphasis}
+      \begin{itemize}
+        \item Second-level sub-item (square bullet)
+        \item Another sub-item with \textit{italic text}
+          \begin{itemize}
+            \item Third-level detail
+          \end{itemize}
+      \end{itemize}
+
+    \item Use \texttt{\textbackslash alert\{text\}} to
+          \alert{highlight key terms} in EPFL red
+
+    \item Teal for examples: \textcolor{EPFLTeal}{positive result}
+  \end{itemize}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 4 -- Mathematics
+% ============================================================
+\begin{frame}
+  \frametitle{Mathematics}
+
+  \begin{itemize}
+    \item Expected risk minimisation:
+  \end{itemize}
+
+  \begin{equation*}
+    \min f(w) \;:=\; \mathbb{E}_{i \sim p}\bigl[f_i(w)\bigr].
+  \end{equation*}
+
+  \begin{itemize}
+    \item One-step MAML reformulation:
+  \end{itemize}
+
+  \begin{equation*}
+    \min F(w) \;:=\; \mathbb{E}_{i \sim p}\bigl[F_i(w)\bigr]
+    \;:=\; \mathbb{E}_{i \sim p}
+    \bigl[f_i\!\bigl(w - \alpha \nabla f_i(w)\bigr)\bigr],
+  \end{equation*}
+
+  \vfill
+  \begin{itemize}
+    \item Convergence bound on the expected gradient norm:
+  \end{itemize}
+
+  \begin{equation*}
+    \frac{1}{K}\sum_{k=0}^{K-1}
+    \mathbb{E}\bigl[\|\nabla F(w_k)\|^2\bigr]
+    \;\leq\;
+    \mathcal{O}\!\left(\frac{1}{\sqrt{K}}\right).
+  \end{equation*}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 5 -- Blocks (theorem, alert, example)
+% ============================================================
+\begin{frame}
+  \frametitle{Block Environments}
+
+  \begin{block}{Theorem (Convergence)}
+    Under $L$-smoothness and bounded variance $\sigma^2$,
+    gradient descent converges at rate
+    $\mathcal{O}(1/\sqrt{K})$.
+  \end{block}
+
+  \begin{alertblock}{Warning}
+    The smoothness parameter $L(w)$ can be unbounded ---
+    verify assumptions before applying.
+  \end{alertblock}
+
+  \begin{exampleblock}{Example}
+    For LQR problems, gradient dominance ensures
+    \emph{global} convergence of policy gradient methods.
+  \end{exampleblock}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 6 -- Columns layout
+% ============================================================
+\begin{frame}
+  \frametitle{Two-Column Layout}
+
+  \begin{columns}[T]
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLRed}{Left Column}}
+
+      \begin{itemize}
+        \item Point~A with supporting detail
+        \item Point~B for context
+        \item Point~C with a reference
+      \end{itemize}
+    \end{column}
+
+    \begin{column}{0.48\textwidth}
+      \textbf{\textcolor{EPFLTeal}{Right Column}}
+
+      \begin{enumerate}
+        \item Step one of the method
+        \item Step two: iterate
+        \item Step three: converge
+      \end{enumerate}
+    \end{column}
+
+  \end{columns}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 7 -- TikZ diagram
+% ============================================================
+\begin{frame}
+  \frametitle{TikZ Diagrams with EPFL Colours}
+
+  \centering
+  \begin{tikzpicture}[
+      node distance=1.8cm,
+      box/.style={rectangle, rounded corners, draw=EPFLDarkGray,
+                  fill=EPFLRed!8, minimum height=0.9cm,
+                  minimum width=2.2cm, font=\small},
+      arr/.style={-{Stealth[length=3mm]}, thick, EPFLDarkGray}
+    ]
+
+    \node[box] (data)  {Data};
+    \node[box, right=of data] (model) {Model};
+    \node[box, right=of model] (train) {Training};
+    \node[box, right=of train] (eval)  {Evaluation};
+
+    \draw[arr] (data)  -- (model);
+    \draw[arr] (model) -- (train);
+    \draw[arr] (train) -- (eval);
+    \draw[arr, EPFLRed, bend right=30]
+      (eval.south) to node[below, font=\scriptsize]{feedback} (model.south);
+
+  \end{tikzpicture}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 8 -- Tables
+% ============================================================
+\begin{frame}
+  \frametitle{Tables with \texttt{booktabs}}
+
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Method} & \textbf{Steps} & \textbf{Rate} \\
+    \midrule
+    Vanilla GD     & $K$   & $\mathcal{O}(1/K)$      \\
+    MAML (1-step)  & $K$   & $\mathcal{O}(1/\sqrt{K})$\\
+    HF-MAML        & $K$   & $\mathcal{O}(1/\sqrt{K})$\\
+    Multi-step GD  & $K$   & $\mathcal{O}(1/K)$       \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{0.5cm}
+  {\small\textcolor{EPFLDarkGray}{%
+    Comparison of convergence rates for non-convex objectives.}}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 9 -- Code listing
+% ============================================================
+\begin{frame}[fragile]
+  \frametitle{Code Listings}
+
+\begin{lstlisting}[language=Python]
+import torch
+
+def maml_inner_loop(model, task, alpha=0.01):
+    """One step of gradient descent on a task."""
+    loss = task.loss(model)
+    grads = torch.autograd.grad(loss, model.parameters())
+    adapted = [p - alpha * g for p, g in
+               zip(model.parameters(), grads)]
+    return adapted
+\end{lstlisting}
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item Use \texttt{[fragile]} on frames containing listings
+    \item Colours are mapped to
+          \texttt{EPFLDarkTeal}, \texttt{EPFLRed}
+  \end{itemize}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 10 -- Overlay / animation
+% ============================================================
+\begin{frame}
+  \frametitle{Step-by-Step Overlays}
+
+  Overlays let you reveal content incrementally:
+
+  \begin{enumerate}
+    \item<1-> Define the task distribution $p$
+    \item<2-> Sample a batch of tasks $\{\mathcal{T}_i\}$
+    \item<3-> Run inner-loop GD on each task
+    \item<4-> \alert{Update the meta-parameters $w$}
+  \end{enumerate}
+
+  \only<4>{%
+    \vspace{0.4cm}
+    \begin{block}{Key Insight}
+      The meta-update aggregates information across all
+      sampled tasks to find a good initialisation.
+    \end{block}
+  }
+\end{frame}
+
+
+% ============================================================
+% SLIDE 11 -- Colour palette reference
+% ============================================================
+\begin{frame}
+  \frametitle{EPFL Colour Palette Reference}
+
+  All brand colours are available as named colours:
+
+  \vspace{0.3cm}
+  \centering
+  \begin{tikzpicture}
+    \foreach \col/\name/\hex [count=\i from 0] in {
+      EPFLRed/EPFLRed/E30613,
+      EPFLDarkGray/EPFLDarkGray/413C3A,
+      EPFLTeal/EPFLTeal/00A79F,
+      EPFLDarkTeal/EPFLDarkTeal/007480,
+      EPFLSalmon/EPFLSalmon/F39869,
+      EPFLDarkRed/EPFLDarkRed/B51F1F,
+      EPFLLightGray/EPFLLightGray/CAC7C7,
+      EPFLPink/EPFLPink/ED6E9C,
+      EPFLBlue/EPFLBlue/4F8FCC%
+    }{
+      \pgfmathtruncatemacro{\row}{int(\i/3)}
+      \pgfmathtruncatemacro{\column}{mod(\i,3)}
+      \fill[\col]
+        (\column*4.2, -\row*1.2) rectangle ++(0.6,0.6);
+      \node[anchor=west, font=\scriptsize\ttfamily]
+        at (\column*4.2+0.75, -\row*1.2+0.3)
+        {\name{} \textcolor{EPFLLightGray}{\#\hex}};
+    }
+  \end{tikzpicture}
+\end{frame}
+
+
+% ============================================================
+% SLIDE 12 -- Quick-reference cheat sheet
+% ============================================================
+\begin{frame}
+  \frametitle{Quick Reference}
+
+  \small
+  \begin{tabular}{@{}p{4.5cm} p{7cm}@{}}
+    \toprule
+    \textbf{What} & \textbf{Command} \\
+    \midrule
+    Load theme
+      & \texttt{\textbackslash usetheme\{EPFL\}} \\
+    Title A (white bg)
+      & \texttt{\textbackslash titlepagestyle\{A\}} \\
+    Title B (photo bg)
+      & \texttt{\textbackslash titlepagestyle\{B\}}
+        then \texttt{\textbackslash titlepageimage\{img.jpg\}} \\
+    Highlight (red)
+      & \texttt{\textbackslash alert\{text\}} \\
+    Teal text
+      & \texttt{\textbackslash textcolor\{EPFLTeal\}\{...\}} \\
+    Block
+      & \texttt{\textbackslash begin\{block\}\{Title\}...} \\
+    Alert block
+      & \texttt{\textbackslash begin\{alertblock\}\{...\}...} \\
+    Two columns
+      & \texttt{\textbackslash begin\{columns\}[T]...} \\
+    Overlays
+      & \texttt{\textbackslash item<2->} or
+        \texttt{\textbackslash only<3>\{...\}} \\
+    Frametitle size
+      & edit \texttt{beamerthemeEPFL.sty}, line
+        with \texttt{frametitle} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+
+\end{document}
