@@ -44,10 +44,10 @@
 
 % ---- Metadata ----
 \title{Template Walkthrough:\\Beamer for EPFL Presentations}
-\subtitle{Presenter}
+\subtitle{Subtitle}
 \author{Jane Doe, John Smith}
-\institute{NCCR Automation -- EPFL, Switzerland}
-\date{Theory Moonshot, 17.10.2025}
+\institute{Institute or logo -- EPFL, Switzerland}
+\date{Date and place}
 
 
 % ============================================================
@@ -254,7 +254,7 @@
     \draw[arr] (model) -- (train);
     \draw[arr] (train) -- (eval);
     \draw[arr, EPFLRed, bend right=30]
-      (eval.south) to node[below, font=\scriptsize]{feedback} (model.south);
+      (eval.north) to node[below, font=\scriptsize]{feedback} (model.north);
 
   \end{tikzpicture}
 \end{frame}
@@ -294,7 +294,7 @@
 import torch
 
 def maml_inner_loop(model, task, alpha=0.01):
-    """One step of gradient descent on a task."""
+    #One step of gradient descent on a task.
     loss = task.loss(model)
     grads = torch.autograd.grad(loss, model.parameters())
     adapted = [p - alpha * g for p, g in
@@ -435,7 +435,7 @@ def maml_inner_loop(model, task, alpha=0.01):
 % SLIDE 12 -- Quick-reference cheat sheet
 % ============================================================
 \begin{frame}
-  \frametitle{Quick Reference}
+  \frametitle{Quick Reference (i)}
 
   \footnotesize
   \begin{tabular}{@{}p{4.5cm} p{8.5cm}@{}}
@@ -459,6 +459,18 @@ def maml_inner_loop(model, task, alpha=0.01):
       & \texttt{\textbackslash begin\{alertblock\}\{...\}...} \\
     Two columns
       & \texttt{\textbackslash begin\{columns\}[T]...} \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Quick Reference (ii)}
+
+  \footnotesize
+  \begin{tabular}{@{}p{4.5cm} p{8.5cm}@{}}
+    \toprule
+    \textbf{What} & \textbf{Command} \\
+    \midrule
     Overlays
       & \texttt{\textbackslash item<2->} or
         \texttt{\textbackslash only<3>\{...\}} \\

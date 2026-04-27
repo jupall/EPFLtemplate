@@ -67,8 +67,8 @@
       ([xshift=0cm, yshift=-5.4cm]current page.north east);
 
     % Title text
-    \node[anchor=north west, text width=7.2cm,
-          font=\fontsize{22}{26}\selectfont\bfseries\color{white},
+    \node[anchor=north west, text width=10cm,
+          font=\fontsize{18}{24}\selectfont\bfseries\color{white},
           inner xsep=0.5cm, inner ysep=0.35cm]
       at ([xshift=4.2cm, yshift=-0.8cm]current page.north west)
       {\inserttitle};
@@ -141,22 +141,22 @@
       ([yshift=-4.0cm]current page.north east);
 
     % Title text inside the red strip
-    \node[anchor=west, text width=10.5cm,
-          font=\fontsize{17}{20}\selectfont\bfseries\color{white},
+    \node[anchor=west, text width=14.5cm,
+          font=\fontsize{15}{20}\selectfont\bfseries\color{white},
           inner xsep=0.5cm]
-      at ([xshift=1.5cm, yshift=-3.25cm]current page.north west)
+      at ([xshift=0.7cm, yshift=-3.25cm]current page.north west)
       {\inserttitle};
 
     % Semi-transparent dark author box (below title strip)
-    \fill[EPFLDarkGray, opacity=0.80]
+    \fill[EPFLDarkGray, opacity=0.60]
       ([xshift=4.0cm, yshift=-4.2cm]current page.north west)
       rectangle
       ([xshift=-0.8cm, yshift=-6.4cm]current page.north east);
 
     % Author text (centered in the dark box)
-    \node[anchor=center, text width=7cm, align=center,
+    \node[anchor=center, text width=7cm, align=left,
           font=\fontsize{11}{14}\selectfont\color{white}]
-      at ([xshift=7.5cm, yshift=-5.0cm]current page.north west)
+      at ([xshift=8.0cm, yshift=-5.0cm]current page.north west)
       {\textbf{\insertauthor}\\[3pt]\insertinstitute};
 
     % Date bottom-right
@@ -238,8 +238,8 @@
 % ---------------------------------------------------------------
 \setbeamertemplate{section in toc}{%
   \leavevmode%
-  \hbox to 0.6cm{\color{EPFLRed}\textbf{\inserttocsectionnumber.}\hss}%
-  \hspace{0.4cm}%
+  \hbox to 0.6cm{\color{EPFLTeal}\textbf{\inserttocsectionnumber.}\hss}%
+  \hspace{0.0cm}%
   \color{EPFLDarkGray}\inserttocsection\par
   \vskip2pt
 }
@@ -254,7 +254,7 @@
 % \outlineframe[Title] -- shorthand for an outline slide that
 % lists the sections in the order they appear in the document.
 % ---------------------------------------------------------------
-\newcommand{\outlineframe}[1][Outline]{%
+\newcommand{\outlineframe}[1][Outline of the presentation]{%
   \begin{frame}{#1}%
     \tableofcontents%
   \end{frame}%
