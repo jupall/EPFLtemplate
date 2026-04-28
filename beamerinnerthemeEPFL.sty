@@ -185,6 +185,37 @@
 \setbeamertemplate{blocks}[rounded][shadow=false]
 
 % ---------------------------------------------------------------
+% FIGURE / TABLE NUMBERING
+%
+% Beamer suppresses caption numbering by default (figures and
+% tables show "Figure:" / "Table:" with no counter). Re-enable
+% the standard LaTeX numbering so \caption{...} produces
+% "Figure 1: ...", "Table 2: ...", etc.
+% ---------------------------------------------------------------
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+
+% ---------------------------------------------------------------
+% THEOREM ENVIRONMENTS -- numbered, plain (not in blocks)
+%
+% Beamer's default wraps theorem/lemma/corollary/definition/
+% example in coloured block boxes and omits numbers. The
+% [ams style] template renders them inline like amsthm
+% (bold "Theorem 1." header, italic body) and enables
+% numbering across all standard theorem-like environments
+% (theorem, lemma, corollary, proposition, definition,
+% example, fact, etc.).
+% ---------------------------------------------------------------
+\setbeamertemplate{theorems}[ams style]
+\setbeamertemplate{theorem begin}{%
+  \normalfont
+  \textbf{\inserttheoremname\ \inserttheoremnumber%
+    \ifx\inserttheoremaddition\@empty\else\ (\inserttheoremaddition)\fi%
+  .}\ \itshape%
+}
+\setbeamertemplate{theorem end}{\par\normalfont}
+
+% ---------------------------------------------------------------
 % SECTION PAGE -- shown automatically at every \section{...}
 %
 % Minimalist layout: section title centered in the middle of the
