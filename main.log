@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.21)  28 APR 2026 14:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.4.21)  5 MAY 2026 12:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -864,7 +864,7 @@ File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count381
 )
-No file main.aux.
+(./main.aux)
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
@@ -885,6 +885,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 58.
 LaTeX Font Info:    ... okay on input line 58.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 58.
 LaTeX Font Info:    ... okay on input line 58.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -942,6 +943,8 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
 Package hyperref Info: Link coloring OFF on input line 58.
+
+(./main.out) (./main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
 
@@ -972,8 +975,8 @@ Dictionary: translator-theorem-dictionary, Language: English
 )
 No file main.bbl.
 \c@lstlisting=\count388
-No file main.nav.
-<epfl-logo-red.png, id=13, 612.3678pt x 265.2309pt>
+(./main.nav)
+<epfl-logo-red.png, id=29, 612.3678pt x 265.2309pt>
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 58.
@@ -986,6 +989,7 @@ File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
 Package pdftex.def Info: epfl-logo-red.png  used on input line 75.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <18> not available
 (Font)              size <17.28> substituted on input line 75.
@@ -1004,166 +1008,183 @@ LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <16> not available
 logo-red.png>]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 96.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 103.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-<photo_julienPallage_engelberg.jpeg, id=26, 4047.12pt x 3035.34pt>
+<photo_julienPallage_engelberg.jpeg, id=42, 4047.12pt x 3035.34pt>
 File: photo_julienPallage_engelberg.jpeg Graphic file (type jpg)
 <use photo_julienPallage_engelberg.jpeg>
 Package pdftex.def Info: photo_julienPallage_engelberg.jpeg  used on input line
- 96.
+ 103.
 (pdftex.def)             Requested size: 455.18874pt x 256.03207pt.
-<epfl-logo-white.png, id=27, 2551.5325pt x 1105.12875pt>
+<epfl-logo-white.png, id=43, 2551.5325pt x 1105.12875pt>
 File: epfl-logo-white.png Graphic file (type png)
 <use epfl-logo-white.png>
-Package pdftex.def Info: epfl-logo-white.png  used on input line 96.
+Package pdftex.def Info: epfl-logo-white.png  used on input line 103.
 (pdftex.def)             Requested size: 42.67078pt x 18.49411pt.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/m/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 96.
+(Font)              size <14.4> substituted on input line 103.
 
 
 LaTeX Font Warning: Font shape `OT1/cmss/bx/n' in size <15> not available
-(Font)              size <14.4> substituted on input line 96.
+(Font)              size <14.4> substituted on input line 103.
 
+<nccr-automation-logo.png, id=44, 823.075pt x 171.64125pt>
+File: nccr-automation-logo.png Graphic file (type png)
+<use nccr-automation-logo.png>
+Package pdftex.def Info: nccr-automation-logo.png  used on input line 103.
+(pdftex.def)             Requested size: 122.79028pt x 25.6073pt.
 [2
 
- <./photo_julienPallage_engelberg.jpeg> <./epfl-logo-white.png>]
+ <./photo_julienPallage_engelberg.jpeg> <./epfl-logo-white.png> <./nccr-automat
+ion-logo.png>]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 110.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 117.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-
-No file main.toc.
+ (./main.toc)
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 110.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 117.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-[3
+ [3
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 118.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 125.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [4
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 142.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 149.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 142
+LaTeX Font Info:    Trying to load font information for U+msa on input line 149
 .
- (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 142
+LaTeX Font Info:    Trying to load font information for U+msb on input line 149
 .
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for OMS+cmtt on input line 
-142.
-LaTeX Font Info:    No file OMScmtt.fd. on input line 142.
+149.
+LaTeX Font Info:    No file OMScmtt.fd. on input line 149.
 
 
 LaTeX Font Warning: Font shape `OMS/cmtt/m/n' undefined
 (Font)              using `OMS/cmsy/m/n' instead
-(Font)              for symbol `textbackslash' on input line 142.
+(Font)              for symbol `textbackslash' on input line 149.
 
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 142.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 149.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 [5
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 181.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 188.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
 
 Package natbib Warning: Citation `robbins1951stochastic' on page 6 undefined on
- input line 181.
+ input line 188.
 
 
 Package natbib Warning: Citation `finn2017maml' on page 6 undefined on input li
-ne 181.
+ne 188.
 
 
 Package natbib Warning: Citation `fallah2020convergence' on page 6 undefined on
- input line 181.
+ input line 188.
 
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 181.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 188.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 [6
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 205.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 199.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 205.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 199.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [7
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 237.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 224.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 237.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 224.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [8
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 267.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 256.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 256.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+ [9
+
+]
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 286.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
-Overfull \hbox (7.2903pt too wide) in paragraph at lines 267--267
+Overfull \hbox (7.2903pt too wide) in paragraph at lines 286--286
  [][] 
  []
 
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 267.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 286.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-[9
+[10
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 291.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 310.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 291.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 310.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <14.4> not available
-(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 291.
- [10
+(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 310.
+ [11
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 298.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 317.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 \openout4 = `main.vrb'.
 
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 318.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 337.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  (./main.vrb
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
@@ -1174,177 +1195,177 @@ LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <8> not available
 )
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 318.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 337.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- [11
+ [12
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 321.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 340.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
-[12
-
-]
-File: epfl-logo-red.png Graphic file (type png)
-<use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 351.
-(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-File: epfl-logo-red.png Graphic file (type png)
-<use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 351.
-(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- [13
+[13
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 351.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 370.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 370.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [14
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 351.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 370.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [15
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 351.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 370.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [16
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 401.
-(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-File: epfl-logo-red.png Graphic file (type png)
-<use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 401.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 370.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [17
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 401.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 420.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 420.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [18
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 401.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 420.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [19
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 401.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 420.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [20
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 444.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 420.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+ [21
+
+]
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 463.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
 
-Package natbib Warning: Citation `vaswani2017attention' on page 21 undefined on
- input line 444.
+Package natbib Warning: Citation `vaswani2017attention' on page 22 undefined on
+ input line 463.
 
 
-Package natbib Warning: Citation `vaswani2017attention' on page 21 undefined on
- input line 444.
+Package natbib Warning: Citation `vaswani2017attention' on page 22 undefined on
+ input line 463.
 
 
 Package natbib Warning: Citation `vaswani2017attention' undefined on input line
- 444.
+ 463.
 
 
-Package natbib Warning: Citation `kingma2015adam' on page 21 undefined on input
- line 444.
+Package natbib Warning: Citation `kingma2015adam' on page 22 undefined on input
+ line 463.
 
 
-Package natbib Warning: Citation `kingma2015adam' on page 21 undefined on input
- line 444.
+Package natbib Warning: Citation `kingma2015adam' on page 22 undefined on input
+ line 463.
 
 
-Package natbib Warning: Citation `kingma2015adam' undefined on input line 444.
+Package natbib Warning: Citation `kingma2015adam' undefined on input line 463.
 
 
-Package natbib Warning: Citation `boyd2004convex' on page 21 undefined on input
- line 444.
+Package natbib Warning: Citation `boyd2004convex' on page 22 undefined on input
+ line 463.
 
 
-Package natbib Warning: Citation `nesterov1983accelerated' on page 21 undefined
- on input line 444.
+Package natbib Warning: Citation `nesterov1983accelerated' on page 22 undefined
+ on input line 463.
 
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 444.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 463.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-[21
+[22
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 481.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 500.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 481.
-(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
- [22
-
-]
-File: epfl-logo-red.png Graphic file (type png)
-<use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 514.
-(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-File: epfl-logo-red.png Graphic file (type png)
-<use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 514.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 500.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [23
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 549.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 533.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 549.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 533.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [24
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 578.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 568.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 568.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
  [25
 
 ]
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 580.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 597.
+(pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
+ [26
+
+]
+File: epfl-logo-red.png Graphic file (type png)
+<use epfl-logo-red.png>
+Package pdftex.def Info: epfl-logo-red.png  used on input line 599.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
 
 No file main.bbl.
 File: epfl-logo-red.png Graphic file (type png)
 <use epfl-logo-red.png>
-Package pdftex.def Info: epfl-logo-red.png  used on input line 580.
+Package pdftex.def Info: epfl-logo-red.png  used on input line 599.
 (pdftex.def)             Requested size: 36.12378pt x 15.6491pt.
-[26
+[27
 
 ]
 \tf@nav=\write6
@@ -1373,23 +1394,14 @@ LaTeX Font Warning: Size substitutions with differences
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  E24AE1671EEE50F50C62677C3E36E178;390.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: E24AE1671EEE50F50C62677C3E36E178;390.
  ) 
 Here is how much of TeX's memory you used:
- 27907 strings out of 467525
- 544360 string characters out of 5418982
- 1189081 words of memory out of 5000000
- 56235 multiletter control sequences out of 15000+600000
+ 28031 strings out of 467525
+ 546206 string characters out of 5418982
+ 1192202 words of memory out of 5000000
+ 56347 multiletter control sequences out of 15000+600000
  641664 words of font info for 94 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,18n,123p,379b,1387s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1415,10 +1427,10 @@ ve/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive
 026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/local/texlive/202
 6/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive
 /2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (26 pages, 1819026 bytes).
+Output written on main.pdf (27 pages, 1838436 bytes).
 PDF statistics:
- 298 PDF objects out of 1000 (max. 8388607)
- 209 compressed objects within 3 object streams
- 59 named destinations out of 1000 (max. 500000)
- 76 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 322 PDF objects out of 1000 (max. 8388607)
+ 230 compressed objects within 3 object streams
+ 61 named destinations out of 1000 (max. 500000)
+ 113 words of extra memory for PDF output out of 10000 (max. 10000000)
 

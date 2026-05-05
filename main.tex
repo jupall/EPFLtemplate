@@ -84,11 +84,18 @@
 % Commands:
 %   \titlepagestyle{B}            -- select Style B
 %   \titlepageimage{photo.jpg}    -- set the background image
+%   \titlepagelogo[opts]{file}    -- append a logo to the bottom-
+%                                    left strip (call once per logo)
 %   The white EPFL logo is used automatically on dark backgrounds.
 % ============================================================
 \titlepagestyle{B}
 \titlepageimage{photo_julienPallage_engelberg.jpeg}
 % This picture has been taken by me, you should add your best picture from Switzerland. :-)
+
+% Bottom-left funder/affiliation logos. Add one line per logo;
+% the optional [height=...] controls the per-logo height.
+\titlepagelogo[height=0.9cm]{nccr-automation-logo}
+% \titlepagelogo[height=0.8cm]{another-logo}
 
 
 \begin{frame}[plain]

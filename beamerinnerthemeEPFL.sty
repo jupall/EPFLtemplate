@@ -40,6 +40,22 @@
   \epfl@hasbgtrue
 }
 
+% ---- bottom-left logo strip (Style B title page) ----
+% Each \titlepagelogo[opts]{file} appends one image to a horizontal
+% strip drawn in the bottom-left corner of the Style B title page.
+% Call multiple times to stack logos side by side. Default height
+% is 0.9cm; override per-logo with the optional argument, e.g.
+%   \titlepagelogo[height=0.7cm]{nccr-automation-logo}
+%   \titlepagelogo{another-funder-logo}
+% The strip is vertically centred so logos of different aspect
+% ratios sit on the same baseline.
+\newcommand{\epfl@logos}{}
+\newcommand{\titlepagelogo}[2][height=0.9cm]{%
+  \g@addto@macro\epfl@logos{%
+    \raisebox{-0.5\height}{\includegraphics[#1]{#2}}\hspace{0.35cm}%
+  }%
+}
+
 % ---- Itemize templates ----
 \setbeamertemplate{itemize item}{\raisebox{0.12ex}{\small$\bullet$}}
 \setbeamertemplate{itemize subitem}{\raisebox{0.1ex}{\scriptsize$\blacksquare$}}
@@ -159,17 +175,24 @@
       at ([xshift=0.7cm, yshift=-3.25cm]current page.north west)
       {\inserttitle};
 
-    % Semi-transparent dark author box (below title strip)
-    \fill[EPFLDarkGray, opacity=0.60]
-      ([xshift=4.0cm, yshift=-4.2cm]current page.north west)
-      rectangle
-      ([xshift=-0.8cm, yshift=-6.4cm]current page.north east);
-
-    % Author text (centered in the dark box)
-    \node[anchor=center, text width=7cm, align=left,
+    % Semi-transparent dark author box (below title strip).
+    % The box is a single tikz node so its height grows with the
+    % author/affiliation text -- no more overflow when there are
+    % many lines. The fill is translucent (fill opacity) while the
+    % text stays fully opaque (text opacity=1). Width is fixed at
+    % ~11.2cm to match the previous visual; only the height varies.
+    \node[anchor=north west,
+          text width=10.2cm, align=center,
+          fill=EPFLDarkGray, fill opacity=0.60, text opacity=1,
+          inner xsep=0.5cm, inner ysep=0.35cm,
           font=\fontsize{11}{14}\selectfont\color{white}]
-      at ([xshift=8.0cm, yshift=-5.0cm]current page.north west)
+      at ([xshift=4.0cm, yshift=-4.2cm]current page.north west)
       {\textbf{\insertauthor}\\[3pt]\insertinstitute};
+
+    % Bottom-left logo strip (populated via \titlepagelogo)
+    \node[anchor=south west, inner sep=0pt]
+      at ([xshift=0.3cm, yshift=0.35cm]current page.south west)
+      {\epfl@logos};
 
     % Date bottom-right
     \node[anchor=south east,
