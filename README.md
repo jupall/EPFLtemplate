@@ -1,18 +1,25 @@
 # EPFL Beamer Theme
 
-An **unofficial** LaTeX Beamer port of EPFL's 2019 PowerPoint visual identity:
-the red title strip, the dark-gray subtitle box, the metropolis-style section
-slides, the headline logo, and the EPFL color palette — all packaged as a
-drop-in Beamer theme.
+Hi! 👋 This is a community LaTeX Beamer theme that mirrors EPFL's 2019
+visual identity — the red title strip, the dark-gray subtitle box, the
+metropolis-style section slides, the headline logo, and the EPFL color
+palette — packaged as a drop-in theme.
 
-This is a community project. It is **not** affiliated with, endorsed by, or
-maintained by EPFL Communications. The goal is to give EPFL students,
-researchers, and labs a `pdflatex`-friendly alternative to the official
-PowerPoint template, with first-class support for math, code listings,
-overlays, and BibTeX citations.
+The motivation is simple: to give EPFL students, researchers, and labs a
+**friendly, `pdflatex`-native alternative to the official PowerPoint
+template** for talks that lean heavily on math, code, overlays, and BibTeX
+references. If you've ever wished you could write your EPFL slides in LaTeX
+without giving up the institutional look, this is for you.
 
-If you spot a way to make it more faithful to the official template, PRs and
-issues are welcome.
+This is an **unofficial** project. It is not affiliated with, endorsed by, or
+maintained by EPFL Communications — but it tries to be faithful to the
+official template, and PRs that bring it closer to the source of truth are
+very welcome.
+
+`main.tex` is both the demo and the documentation: every feature is shown
+with surrounding source comments explaining the intent. The fastest way to
+get started is to clone the repo, open `main.tex`, and start replacing the
+content with your own.
 
 ## Snapshots
 
@@ -22,6 +29,10 @@ issues are welcome.
 The author/affiliation box auto-grows with the number of lines, and the
 bottom-left logo strip accepts any number of funder/lab logos via
 `\titlepagelogo`.
+
+> 📸 Add your **best picture of Switzerland** as the background — it sets
+> the tone for the whole talk. The one shown here was taken by me in
+> Engelberg.
 
 ### Title page — Style A (white background)
 ![Title page A](docs/snapshots/title-a.png)
@@ -55,24 +66,12 @@ synchronised with the references frame at the end of the deck.
 slide-number stays put across overlay steps so the audience perceives one
 animated slide.
 
-## Quick start
+### EPFL color palette
+![EPFL color palette](docs/snapshots/palette.png)
 
-```sh
-git clone <this-repo> mytalk
-cd mytalk
-pdflatex main.tex   # twice for cross-refs / overlays
-bibtex   main
-pdflatex main.tex
-pdflatex main.tex
-```
-
-Required files (all already in this repo):
-`beamerthemeEPFL.sty`, `beamercolorthemeEPFL.sty`,
-`beamerouterthemeEPFL.sty`, `beamerinnerthemeEPFL.sty`,
-`epfl-logo-red.png`, `epfl-logo-white.png`.
-
-The bibliography uses `IEEEtranN.bst` (IEEE numeric for natbib). If BibTeX
-complains, install TeX Live's `IEEEtran` package — it is not vendored here.
+All nine brand colors are exposed as named colors (`EPFLRed`, `EPFLTeal`,
+`EPFLDarkGray`, …) and can be used anywhere — `\textcolor`, TikZ,
+`lstlisting`, table cells, etc.
 
 ## Public API (cheat sheet)
 
@@ -85,9 +84,6 @@ complains, install TeX Live's `IEEEtran` package — it is not vendored here.
 | `\mainend` | Freeze the section-page progress-bar denominator before back-matter |
 | `\citefoot{key}` | Inline `[n]` + full reference as a small footnote |
 | `\bibliographyframe[Title]{ref}` | Multi-page bibliography frame |
-
-`main.tex` is both the demo and the documentation — every feature is shown
-with the surrounding source comments explaining the intent.
 
 ## License & credits
 
