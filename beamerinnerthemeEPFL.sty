@@ -101,12 +101,18 @@
       at ([xshift=4.2cm, yshift=-0.8cm]current page.north west)
       {\inserttitle};
 
-    % Author (bottom of red box)
-    \node[anchor=south west, text width=7.2cm,
-          font=\fontsize{11}{13}\selectfont\bfseries\color{white},
-          inner xsep=0.5cm, inner ysep=0.3cm]
+    % Author + institute (bottom of red box). Single node so the
+    % content stacks vertically and grows upward from the anchor;
+    % text width is set so \\ in \institute is legal (avoids the
+    % "Not allowed in LR mode" error you'd get without it).
+    \node[anchor=south west, text width=11cm, align=left,
+          inner xsep=0.5cm, inner ysep=0.3cm,
+          color=white]
       at ([xshift=4.2cm, yshift=-5.4cm]current page.north west)
-      {\insertauthor};
+      {%
+        {\fontsize{11}{13}\selectfont\bfseries\insertauthor}\\[4pt]
+        {\fontsize{9}{11}\selectfont\insertinstitute}%
+      };
 
     % Dark gray subtitle / role box (bottom-left)
     \fill[EPFLDarkGray]
@@ -119,11 +125,12 @@
       at ([xshift=2.0cm, yshift=1.4cm]current page.south west)
       {\insertsubtitle};
 
-    % Institute
-    \node[anchor=west,
-          font=\fontsize{10}{12}\selectfont\color{EPFLTeal}]
-      at ([xshift=4.5cm, yshift=2.0cm]current page.south west)
-      {\insertinstitute};
+    % Bottom-left logo strip (populated via \titlepagelogo).
+    % Sits in the white band below the red box and to the right
+    % of the dark-gray subtitle box.
+    \node[anchor=south west, inner sep=0pt]
+      at ([xshift=4.2cm, yshift=0.4cm]current page.south west)
+      {\epfl@logos};
 
     % Date bottom-right
     \node[anchor=south east,
