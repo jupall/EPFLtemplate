@@ -1,6 +1,6 @@
 # EPFL Beamer Theme
 
-Hi! 👋 This is a community LaTeX Beamer theme that mirrors EPFL's 2019
+Hi! This is a community LaTeX Beamer theme that mirrors EPFL's 2019
 visual identity — the red title strip, the dark-gray subtitle box, the
 metropolis-style section slides, the headline logo, and the EPFL color
 palette — packaged as a drop-in theme.
