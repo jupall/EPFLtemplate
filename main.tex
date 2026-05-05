@@ -49,8 +49,9 @@
 % ---- Metadata ----
 \title{Template Walkthrough:\\Beamer for EPFL Presentations}
 \subtitle{Subtitle}
-\author{Julien Pallage, John Smith}
-\institute{Institute or logo -- EPFL, Switzerland}
+\author{Julien Pallage$^{\text{1}}$ and Author 2$^{\text{2}}$}
+\institute{ $^{\text{1}}$Laboratoire d'Automatique -- EPFL, Switzerland\\
+ $^{\text{2}}$Institute of Author 2 -- University, Country}
 \date{Date and place}
 
 
@@ -95,7 +96,7 @@
 % Bottom-left funder/affiliation logos. Add one line per logo;
 % the optional [height=...] controls the per-logo height.
 \titlepagelogo[height=0.9cm]{nccr-automation-logo}
-% \titlepagelogo[height=0.8cm]{another-logo}
+\titlepagelogo[height=1.3cm]{epfl-logo-red}
 
 
 \begin{frame}[plain]
@@ -348,6 +349,14 @@ def maml_inner_loop(model, task, alpha=0.01):
 % returns the FRAME index, not the page index. This is what
 % makes the effect feel like a single animated slide.
 % ============================================================
+\begin{frame}{Simple animation}
+
+The simplest animation involves using the command \texttt{\textbackslash pause}.\vspace{1em}\pause 
+
+This allows you to \alert{pause} the appearance of different blocks of content.
+    
+\end{frame}
+
 \begin{frame}
   \frametitle{Step-by-Step Overlays}
 
