@@ -13,8 +13,7 @@ without giving up the institutional look, this is for you.
 
 This is an **unofficial** project. It is not affiliated with, endorsed by, or
 maintained by EPFL Communications — but it tries to be faithful to the
-official template, and PRs that bring it closer to the source of truth are
-very welcome.
+official template.
 
 `main.tex` is both the demo and the documentation: every feature is shown
 with surrounding source comments explaining the intent. The fastest way to
