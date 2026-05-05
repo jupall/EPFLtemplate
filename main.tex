@@ -14,9 +14,8 @@
 %      beamercolorthemeEPFL.sty     (EPFL colour palette)
 %      beamerouterthemeEPFL.sty     (logo, headline, footline)
 %      beamerinnerthemeEPFL.sty     (title pages, blocks, items)
-%      epfl-logo-red.png            (red logo for white slides)
-%      epfl-logo-white.png          (white logo for photo slides)
-%      campus-placeholder.jpg       (background for Style B demo)
+%      logos/                       (EPFL + funder/lab logos)
+%      pictures/                    (background photos for Style B)
 %
 % ============================================================
 
@@ -33,6 +32,12 @@
 \usepackage{listings}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, positioning, calc}
+
+% Where \includegraphics looks. Bare filenames in main.tex and in
+% the .sty files (e.g. {epfl-logo-red}, {nccr-automation-logo},
+% {photo_julienPallage_engelberg.jpeg}) are resolved against these
+% directories in order. To add a new asset folder, append it here.
+\graphicspath{{logos/}{pictures/}{./}}
 
 % ---- Code listing style ----
 \lstset{
