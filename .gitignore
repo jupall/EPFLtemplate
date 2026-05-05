@@ -1,0 +1,8 @@
+# Local-only Claude Code project file
+CLAUDE.md
+
+# LaTeX build artefacts -- ignore every main.* file EXCEPT
+# the source (main.tex) and the rendered output (main.pdf).
+main.*
+!main.tex
+!main.pdf
